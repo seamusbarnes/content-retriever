@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+pandas
+matplotlib
+tiktoken
+lxml
+html5lib
+sentence-transformers
+rank-bm25
+scikit-learn
+joblib
+fastapi
+uvicorn
+openai

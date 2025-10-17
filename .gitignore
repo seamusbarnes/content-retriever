@@ -1,0 +1,48 @@
+# Secrets (e.g. openai API key)
+.secrets.yaml
+
+# Data
+data/
+*.html
+*.csv
+*.json
+*.json/
+
+# Embeddings
+features/
+*.npz
+*.pkl
+
+# Virtual evironments
+venv/
+
+# Miscellaneous "non-production" code
+scratch/
+helpers/
+
+# Python build/cache directories
+__pycache__/
+
+# Compiled Python files
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution/packaging
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+output.md
+deleteme.md
+
+# macOS/Windows system files
+.DS_Store
+Thumbs.db
